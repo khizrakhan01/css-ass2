@@ -1,0 +1,169 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+
+.box1 {
+  float: left;
+  width: 300px;
+  height: 900vh;
+  background: black;
+  display: inline;
+}
+
+.box1 .link{
+  padding: 15px ;
+}
+
+
+
+
+.box2 {
+  
+  max-width: 500%;
+  height: 900vh;
+  /* background: #d99a09 */
+  background-color: white;
+  overflow-y: hidden;
+  vertical-align: top;
+}
+
+.img{
+
+    width: 120px;
+    height: 120px;
+    text-align: center;
+    border-radius: 50%;
+  border: 8px solid  #d99a09;
+
+  margin-left: 30%;
+}
+    
+
+
+  /* justify-content: center;
+  align-items: center;     
+   */
+  
+
+.link a{
+
+  text-decoration: none;
+    outline: none;
+    color: #d99a09;
+    
+    text-align: justify;
+}
+
+h1{
+  padding-left: 80px;
+  margin-top: 40px;
+  text-align: left;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 50px;
+    /* color: #5c5750; */
+    color: #63605b;
+    
+}
+ strong {
+  color: #d99a09;
+
+
+
+}
+
+
+h2 span{
+  color: #d99a09;
+ font-size: 15px;
+ margin-left: 35%;
+}
+h3 ,h4{
+  color: gray;
+  padding-left: 80px;
+
+}
+
+b{
+  color: #d99a09;
+}
+p{
+  padding-top: 60px;
+}
+
+
+
+.icon{
+ padding-left: 80px;
+}
+
+.icon , a :hover{
+  color: #d99a09;
+  font-size: 40px;
+}
+
+.icon a{
+  margin: 12px;
+  color: black;
+}
+
+.icon i{
+  width: 50px;
+  height: 50px;
+}
+h2{
+  color: gray;
+  padding-left: 80px;
+  font-size: 30px;
+  padding-top: 5%;
+  
+    font-family: "Momo Trust Display", sans-serif;
+
+}
+
+h5{
+ color: gray;
+  padding-left: 80px;
+  font-size: 25px;
+  /* padding-top: 5%; */
+  
+     font-family: "Montserrat", sans-serif;
+}
+
+
+.pic{
+  padding-left: 80px;
+  padding-top: 25px;
+  font-size: 40px;
+ 
+}
+
+ol{
+   list-style: none;
+  padding-left: 80px;
+  font-size: 18px;
+  color:  gray;;
+}
+
+.box2 .icon a img:hover{
+
+color: #d99a09;
+
+border-radius: 50%;
+}
+
+
+
+/* ///////////////////////////////////////////// */
+
+
+
